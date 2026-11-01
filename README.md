@@ -7,7 +7,7 @@ Built by James and Nick in Australia. Written in TypeScript. It runs as a web
 app you add to the iPad Home Screen, and in a web browser on a desktop or
 laptop computer.
 
-Play it at [conquest.datacrafter.net](https://conquest.datacrafter.net).
+Play it at [conquest.ninjawombal.com](https://conquest.ninjawombal.com).
 
 Read [DESIGN-BRIEF.md](DESIGN-BRIEF.md) first. It holds every decision and the
 reason for it.

@@ -209,9 +209,8 @@ nothing on the screen disagrees with the rules.
 - [x] 3.4 Publish to Cloudflare Pages. Done 2026-09-07. Project `conquest`,
       building from `nick2468/Conquest` on `main`, live at
       `conquest-bih.pages.dev`. Every push to main now rebuilds it.
-- [x] 3.5 Point `conquest.datacrafter.net` at it. Done 2026-09-07. One new
-      CNAME beside the existing records, and every name already on the
-      domain still answers 200.
+- [x] 3.5 Point `conquest.ninjawombal.com` at it. Moved there 2026-11-01.
+      One new CNAME beside the existing records at Porkbun.
 - [ ] 3.6 Add it to the iPad Home Screen and play a game with Wi-Fi turned
       off. Needs Nick and the iPad. This is the task that decides the phase.
 
@@ -2538,7 +2537,7 @@ type-checks.
 
 **Not deployed.** The server runs locally and everything above was driven
 against it. Putting it on Cloudflare is a change to Nick's live account,
-which also runs the datacrafter.net DNS and other services, so that waits
+which also runs other services, so that waits
 for him to say go. Until an address is set at build time, the
 game does not offer playing together at all, which is better than offering
 it and failing.
@@ -2682,7 +2681,7 @@ something to play with while the interesting part gets built.
 | 0 - the scaffold | **Complete** 2026-09-06. 41 tests green, build clean. |
 | 1 - the rules engine | **COMPLETE** 2026-09-06. A whole game plays in code. |
 | 2 - the screen | **COMPLETE** 2026-09-07, both guards included. |
-| 3 - the Home Screen app | **Live at conquest.datacrafter.net.** Only 3.6 left. |
+| 3 - the Home Screen app | **Live at conquest.ninjawombal.com.** Only 3.6 left. |
 | 4 - computer players | **COMPLETE** 2026-09-07. 4.1 to 4.13 all done. |
 | 5 - maps of your own | **COMPLETE** 2026-09-08. Three maps, a file format and an editor. |
 | 6 - separate devices | **Built and driven** 2026-09-08. Not deployed: Nick's call. |

@@ -11,7 +11,8 @@ has been played with the server switched off.
 
 ## It is live
 
-**https://conquest.datacrafter.net** — published 2026-09-07.
+**https://conquest.ninjawombal.com** - first published 2026-09-07, moved to this address
+2026-11-01.
 
 | Thing | Value |
 |---|---|
@@ -29,14 +30,12 @@ next time. Step 4 onward is what is left to do.
 
 ### What changed in DNS
 
-One record was added. Nothing was edited or removed.
+One record was added at Porkbun, which runs DNS for `ninjawombal.com`. Nothing
+else there was edited or removed.
 
 | Type | Name | Content |
 |---|---|---|
 | CNAME | conquest | `conquest-bih.pages.dev` |
-
-Every other name on the domain, and the mail records, were all checked
-afterwards and all still answer.
 
 ---
 
@@ -116,20 +115,18 @@ The first build takes a couple of minutes. It ends with a URL like
 
 ---
 
-## 3. Point conquest.datacrafter.net at it (done)
+## 3. Point conquest.ninjawombal.com at it (done)
 
 1. In the Pages project, open **Custom domains**, then **Set up a custom
    domain**.
-2. Enter `conquest.datacrafter.net`.
-3. Cloudflare already runs DNS for `datacrafter.net`, so it offers to add the
-   record itself. Accept.
+2. Enter `conquest.ninjawombal.com`.
+3. Choose **My DNS provider**, then **Begin CNAME setup**. Cloudflare shows the
+   record to add.
+4. At Porkbun, add that CNAME record to `ninjawombal.com`.
+5. Back in Cloudflare, press **Check DNS records**.
 
-**One thing that looks wrong but is not.** While the domain says "Verifying",
-Cloudflare shows a panel headed "Complete DNS setup", telling you to add the
-CNAME by hand at your DNS provider. Ignore it. That text appears for everyone,
-including people whose DNS Cloudflare already runs. The record had in fact
-already been created. Check the DNS records list before adding anything, or
-you will end up with two.
+Add the domain in Cloudflare BEFORE adding the record at Porkbun. Porkbun's
+default wildcard record stays as it is. A named record takes priority over it.
 
 The certificate takes a few minutes. **HTTPS is not optional here**: a service
 worker only runs on a secure page. Without it the game still loads, but never
@@ -143,7 +140,7 @@ worked on this machine with no certificate.
 
 ## 4. Add it to the iPad Home Screen
 
-1. Open `https://conquest.datacrafter.net` in **Safari**. It must be Safari.
+1. Open `https://conquest.ninjawombal.com` in **Safari**. It must be Safari.
    Chrome on iPadOS cannot add a Home Screen app.
 2. Press the Share button.
 3. Choose **Add to Home Screen**.
@@ -186,7 +183,7 @@ The cost is that a new version does not appear at once. To take one:
 
 The new version is running. If it is stubborn, open the site in Safari, then
 Settings, Safari, Advanced, Website Data, and remove
-`conquest.datacrafter.net`. That clears the stored copy and the next visit
+`conquest.ninjawombal.com`. That clears the stored copy and the next visit
 fetches everything fresh.
 
 ---

@@ -52,10 +52,10 @@ That is the whole trick. It is a normal website that behaves like an app.
 
 ## Where it will live
 
-The URL will be **https://conquest.datacrafter.net**.
+The URL is **https://conquest.ninjawombal.com**.
 
-Nick already owns `datacrafter.net` through Cloudflare. Adding `conquest` is
-one more DNS record.
+Nick owns `ninjawombal.com` through Porkbun. The game needs one CNAME record
+there, pointing at the Cloudflare Pages project.
 
 **Hosting: Cloudflare Pages.** It builds the site from a Git repository and
 serves it for free. No machine of Nick's has to stay switched on.
@@ -224,7 +224,7 @@ gets smarter in steps James can understand and change.
 
 ### Phase 3 - the PWA wrapper
 Add the manifest and the service worker. Publish to
-`conquest.datacrafter.net`. Add it to the iPad Home Screen. The game now runs
+`conquest.ninjawombal.com`. Add it to the iPad Home Screen. The game now runs
 with no internet.
 
 ### Phase 4 - custom maps
@@ -296,7 +296,7 @@ Nick is also teaching him Git, using this repository.
 
 - D1. Build a PWA, not a native app. Nick has no Mac and free Apple signing
   expires after 7 days.
-- D2. Host on Cloudflare Pages at `conquest.datacrafter.net`. Not DuckDNS.
+- D2. Host on Cloudflare Pages at `conquest.ninjawombal.com`. Not DuckDNS.
 - D3. Language is TypeScript.
 - D4. Keep the rules engine pure and separate from the view.
 - D5. Phase 1 uses a small Australia map of 10 territories. The count was

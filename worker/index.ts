@@ -34,7 +34,7 @@ export interface Env {
  * on some other website from quietly opening games on Nick's account.
  */
 const ALLOWED = [
-  'https://conquest.datacrafter.net',
+  'https://conquest.ninjawombal.com',
   'http://localhost:5180',
   'http://localhost:5181',
 ]
